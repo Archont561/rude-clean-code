@@ -6,7 +6,7 @@
       "name": "rude-clean-code-dev",
       "devDependencies": {
         "@eugeniughelbur/agents-md": "0.1.0",
-        "backlog.md": "1.55.3",
+        "backlog.md": "2.0.6",
         "markdownlint-cli2": "0.24.0",
         "skills": "1.7.6",
       },
@@ -37,19 +37,19 @@
 
     "argparse": ["argparse@2.0.1", "", {}, "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="],
 
-    "backlog.md": ["backlog.md@1.55.3", "", { "optionalDependencies": { "backlog.md-darwin-arm64": "1.55.3", "backlog.md-darwin-x64": "1.55.3", "backlog.md-linux-arm64": "1.55.3", "backlog.md-linux-x64": "1.55.3", "backlog.md-windows-arm64": "1.55.3", "backlog.md-windows-x64": "1.55.3" }, "bin": { "backlog": "cli.js" } }, "sha512-HN37ifPKQR28QAEdKO9g9sF/DjmTaVkBSfMK2BleNrbIShe8evFqoPpGlyvQtAQM1XKW+5guPW3+c5Tt8Mrpew=="],
+    "backlog.md": ["backlog.md@2.0.6", "", { "optionalDependencies": { "backlog.md-darwin-arm64": "2.0.6", "backlog.md-darwin-x64": "2.0.6", "backlog.md-linux-arm64": "2.0.6", "backlog.md-linux-x64": "2.0.6", "backlog.md-windows-arm64": "2.0.6", "backlog.md-windows-x64": "2.0.6" }, "bin": { "backlog": "cli.js" } }, "sha512-ZdpVBr8VBvqYbmhi2nnihPwbVabTqfeNPGkHoTJrkynrrVEUjP9C3XuenFIpw1hydYhRGrVDhEAaM894xYQtyQ=="],
 
-    "backlog.md-darwin-arm64": ["backlog.md-darwin-arm64@1.55.3", "", { "os": "darwin", "cpu": "arm64" }, "sha512-DTNxLl2FUu7k+F9XngvhNFWdQgcKbZwzlJrseBLc6S4Hs2zeh4BNQrMvSwE30Ei8Ic8FyfezikMljr7jjjGjOg=="],
+    "backlog.md-darwin-arm64": ["backlog.md-darwin-arm64@2.0.6", "", { "os": "darwin", "cpu": "arm64" }, "sha512-fte5VsYOb/Xdf1aX2RRWqjkTp56CAU8qkaufqL2Pra0Yw14wgqMTEdgC9UIKfpGYXcSOjFG3TXOhFNxr0TQMSw=="],
 
-    "backlog.md-darwin-x64": ["backlog.md-darwin-x64@1.55.3", "", { "os": "darwin", "cpu": "x64" }, "sha512-2b6vBrxexCQ0nzMS6BgLeHUROiP3iHitzJgo4pZFqbljECE00d7nhw1C77v4/LNt8hUdSzu+xcofDvoNhQs8ZA=="],
+    "backlog.md-darwin-x64": ["backlog.md-darwin-x64@2.0.6", "", { "os": "darwin", "cpu": "x64" }, "sha512-SG+7KxFmUi76+8JpzCUZwn3EyL2hJEOTXioBP4siLxgNj732198ZSWOwHN8aKbFvuBlAHocOBMFTxKFWreZEAw=="],
 
-    "backlog.md-linux-arm64": ["backlog.md-linux-arm64@1.55.3", "", { "os": "linux", "cpu": "arm64" }, "sha512-EoHqKYU80UNyCa7l/nhuEyztW1GCxG9O9S6wm167Vxf6ZRD8fwWrTgqGnvWbesbUrgOshw3OShAbGYRHyWie/g=="],
+    "backlog.md-linux-arm64": ["backlog.md-linux-arm64@2.0.6", "", { "os": "linux", "cpu": "arm64" }, "sha512-4ezMujIb6r3mQ+X9Si1v9MV+kuPSiTTdXrZ2dItFbZAZ2pzQjcWr3KYTAJs5vOGcaqvwnQPXfPA4BMR6e0MU6w=="],
 
-    "backlog.md-linux-x64": ["backlog.md-linux-x64@1.55.3", "", { "os": "linux", "cpu": "x64" }, "sha512-UBBNFDWmiJhkAqKy0jE39meVTF587EA8hh2qLk9Ag/mGosMpK5QdFqPqRafCIaowgxZCp0y++Vy5ZID2zoMpZg=="],
+    "backlog.md-linux-x64": ["backlog.md-linux-x64@2.0.6", "", { "os": "linux", "cpu": "x64" }, "sha512-vh3loARpwO9FMPRNbnbnCI7iI/Nznvbi8d9BDb1VRe1rfKv1Ut/tlY3PisqyigL/zqV2XAfuusFp41PE/6eFFA=="],
 
-    "backlog.md-windows-arm64": ["backlog.md-windows-arm64@1.55.3", "", { "os": "win32", "cpu": "arm64" }, "sha512-gVAV63W+BpXQg0A5IEawLAM6GKbMsakNnFr/X20OWjxqURgiOAP6n6nA8OszzABFqaH2r5V+dQq9qE1yMGZh0Q=="],
+    "backlog.md-windows-arm64": ["backlog.md-windows-arm64@2.0.6", "", { "os": "win32", "cpu": "arm64" }, "sha512-RxlAtSDf7CowHOoXk8WBV7234RI3mKNHjzdr4zQVZotNo6UcSrXbuUgdh7m3B84ACCNEUcsSX1NXPIbzTheiSw=="],
 
-    "backlog.md-windows-x64": ["backlog.md-windows-x64@1.55.3", "", { "os": "win32", "cpu": "x64" }, "sha512-aChbRaLGYyuRM3HDYQsU5CeylwyqyhpqYLPa2Q88YTDvjHqcjTFG8yHPTENP6JMjfqq0MyxMBuTN/rrriF9C7w=="],
+    "backlog.md-windows-x64": ["backlog.md-windows-x64@2.0.6", "", { "os": "win32", "cpu": "x64" }, "sha512-l/AC2fHhqMiEP1G++GO4xaA0nqQ7wZdGPvy/fL/UaeudCTCbr6N+Od8JE8jBrrrtxEHYnAINkp4HaA2kMKLodQ=="],
 
     "braces": ["braces@3.0.3", "", { "dependencies": { "fill-range": "^7.1.1" } }, "sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA=="],
 
